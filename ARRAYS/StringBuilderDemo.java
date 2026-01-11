@@ -4,9 +4,9 @@ public class StringBuilderDemo {
     public static void main(String[] args) {
         // Create StringBuilder with initial text
         StringBuilder sb = new StringBuilder("Hello");
-
+ 
         // 1. append()
-        sb.append(" World");
+        sb.append(" World");  
         System.out.println("append: " + sb);
 
         // 2. insert()

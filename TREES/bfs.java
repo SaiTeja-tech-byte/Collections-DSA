@@ -1,4 +1,4 @@
-package TREES;
+package Trees;
 import java.util.*;
 
 

@@ -1,4 +1,4 @@
-package TREES;
+package Trees;
 
 public class postOrder {
     public static class Node {

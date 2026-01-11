@@ -1,7 +1,7 @@
 import java.util.*;
-public class longestSubarray_Optimized {
+public class numberofSubarrays {
     public static void main(String[] args) {
-        int nums[]={1, 2, 3, 1, 1, 1, 1, 2};
+        int nums[]={-1, 2, 3, 1, 1, 1, 1, 2};
         int k=6;
         int result=optimized(nums,k);
         System.out.println(result);

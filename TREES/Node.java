@@ -1,4 +1,6 @@
-package TREES;
+package Trees;
+
+//import treeProblems.Node;
 
 public class Node {
     int data;

@@ -1,4 +1,4 @@
-package TREES;
+package Trees;
 
 public class preOrder {
     
